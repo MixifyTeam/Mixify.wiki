@@ -23,9 +23,11 @@ Is wiki mein aapko setup, usage aur contribution ki saari info milegi.
 
 ## ✨ Features
 
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
+- 
+<img width="4096" height="2304" alt="mixify-feature-graphic-4096x2304" src="https://github.com/user-attachments/assets/3448ad96-79be-4145-ba50-9949ff7ea564" />
+
+- <img width="880" height="496" alt="listen-together-wide" src="https://github.com/user-attachments/assets/39c9e8ac-cb47-41fd-beab-c2bf870b341a" />
+
 
 ## 🤝 Contributing
 
